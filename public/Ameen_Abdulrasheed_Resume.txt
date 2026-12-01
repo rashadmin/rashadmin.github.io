@@ -1,0 +1,41 @@
+AMEEN ABDULRASHEED
+Software Developer | Data Scientist | AI/ML Engineer | Data Engineer
++234 906 134 6884 | pysama.tech@gmail.com | linkedin.com/in/pytech | github.com/rashadmin | Nigeria
+
+PROFESSIONAL SUMMARY
+Electrical & Electronics Engineering graduate who builds across the technical stack - AI/agentic systems, data science, and data engineering are hands-on core strengths, backed by working frontend knowledge (React/Next.js) applied via AI-assisted development tools. Independently designed and shipped a WhatsApp-first AI emergency-response platform (LangGraph, FastAPI) end-to-end, from agent architecture through production deployment.
+
+TECHNICAL SKILLS
+Languages: Python, TypeScript, JavaScript, SQL, Bash/Shell, HTML/CSS
+AI / LLM: LangGraph, LangChain, RAG, Google Gemini API, prompt engineering, Pydantic, LangSmith
+Data Science / ML: Scikit-learn, Pandas, NumPy, SciPy, EDA, statistical modeling, time-series forecasting
+Data Engineering: Apache Airflow, Docker, PostgreSQL, Redis, ETL pipeline design
+Software / Full-Stack: FastAPI, REST APIs, SSE, Node.js, Git/GitHub, React/Next.js, Tailwind CSS
+Visualization: Streamlit, Dash, Plotly, Seaborn, Matplotlib, Jupyter, pytest
+
+PROFESSIONAL EXPERIENCE
+Lead Developer - MedicAI (Independent Venture, Part-Time)
+Opifer (Health-Tech Startup, Co-Founded)
+- Built a WhatsApp-first AI emergency-response platform that guides bystanders through medical emergencies in real time and coordinates pre-alerts to nearby hospitals.
+- Architected the backend using FastAPI and LangGraph with an SSE streaming pipeline and multi-agent orchestration.
+- Integrated Meta WhatsApp Cloud API and Foursquare Places API.
+- Set up LangSmith tracing for observability and routing diagnostics.
+
+PROJECTS
+MedicAI Agent: LangGraph, LangChain, Gemini 2.5 Flash, Redis, LangSmith - github.com/rashadmin/medic_ai_agent
+GuardianVital & MedicAI Web: Next.js, TypeScript, Tailwind CSS - github.com/rashadmin/GuardianVital
+NY Taxi Workflow: Apache Airflow, Docker, PostgreSQL - github.com/rashadmin/ny-taxi-workflow-orchestration
+Weekly Sales Clustering: Python, Scikit-learn, Pandas, Streamlit, Dash, Plotly - github.com/rashadmin/Weekly-Sales-Transaction-Clustering
+
+EDUCATION
+B.Eng. Electrical & Electronics Engineering (Control Systems), 2025
+University of Ilorin - CGPA 4.43/5.00 (Second Class Upper Honours)
+
+CERTIFICATIONS
+- Applied Data Science Program - WorldQuant University
+- Machine Learning Specialization - Andrew Ng, Stanford/Coursera
+- Python Bootcamp - Computer Science Academy Africa
+
+LEADERSHIP & COMMUNITY
+- President, ICT Community Development Service (CDS) Group, NYSC.
+- Technical Director & Python Instructor, NAEEES.
